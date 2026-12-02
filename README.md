@@ -20,6 +20,7 @@ I'm an **Information Systems Engineer** and Full Stack developer. I build web ap
 Since **2024**, working at a company and as a freelancer, I've shipped production e-commerce with real payments, secured APIs, and integrated **AI (LLMs) into live products**.
 
 - 💼 **Full Stack Engineer @ Touken** (Chile, remote · 2025) — built features for an AI platform used by 10 companies that analyzes audio, video and text responses with OpenAI
+- 🏋️ **Full Stack Engineer @ Infinito** (internship · 2026 – present) — built a training-tracking PWA and trainer panel for a gym, in production
 - 🛒 **Freelance developer** (2024 – present) — designing, building and deploying web apps for clients, from requirements to post-launch support
 - 🎓 **Information Systems Engineer** — UTN FRSR 
 - 📍 San Rafael, Mendoza, Argentina
@@ -57,12 +58,11 @@ Since **2024**, working at a company and as a freelancer, I've shipped productio
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📦 InventorySystem</h3>
-      <a href="https://inventory-system-five-steel.vercel.app"><img src="https://img.shields.io/badge/Live_demo-2EA043?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
-      <a href="https://github.com/agustinalanis/inventorysystem-case-study"><img src="https://img.shields.io/badge/Case_study-30363D?style=flat-square&logo=github&logoColor=white" alt="Case study"/></a>
-      <a href="https://agusdev-portfolio.vercel.app/proyectos/intelligent-inventory-system"><img src="https://img.shields.io/badge/Portfolio-8957E5?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-      <p>Inventory management with hexagonal architecture, JWT refresh-token rotation and RBAC. 146 automated tests, CI with GitHub Actions and an AI service that suggests restocking.</p>
-      <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Prisma</code> <code>OpenAI API</code> <code>Swagger</code>
+      <h3>🏋️ Gym Training Platform</h3>
+      <a href="https://github.com/agustinalanis/gym-pescadores-case-study"><img src="https://img.shields.io/badge/Case_study-30363D?style=flat-square&logo=github&logoColor=white" alt="Case study"/></a>
+      <a href="https://agusdev-portfolio.vercel.app/proyectos/gym-training-platform"><img src="https://img.shields.io/badge/Portfolio-8957E5?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+      <p>Training-tracking PWA and trainer panel, in production at a gym. Plans by cycles, sets and weights, member progress, MEMBER/TRAINER/ADMIN roles, invitations and audit log. 1,000+ automated tests, CI with GitHub Actions, deployed on a Linux server (nginx, systemd).</p>
+      <code>React</code> <code>TypeScript</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Vitest</code>
     </td>
     <td width="50%" valign="top">
       <h3>📨 AI Inbox Triage</h3>
@@ -103,4 +103,4 @@ Since **2024**, working at a company and as a freelancer, I've shipped productio
 
 ---
 
-<p align="center"><b>🔎 Open to Full Stack roles(remote)</b> — <a href="mailto:agusalanis.dev@gmail.com">agusalanis.dev@gmail.com</a></p>
+<p align="center"><b>🔎 Open to Full Stack roles (remote)</b> — <a href="mailto:agusalanis.dev@gmail.com">agusalanis.dev@gmail.com</a></p>
