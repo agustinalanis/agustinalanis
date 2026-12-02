@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=1500&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=false&width=700&height=45&lines=Full+Stack+Developer+%F0%9F%92%BB" alt="Full Stack Developer" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=1500&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=false&width=700&height=45&lines=Systems+Engineering+Student+%40+UTN+%F0%9F%8E%93" alt="Systems Engineering Student @ UTN" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=1500&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=false&width=700&height=45&lines=Information+Systems+Engineer+%40+UTN+%F0%9F%8E%93" alt="Information Systems Engineer @ UTN" />
 </p>
 
 <p align="center">
@@ -16,13 +16,22 @@
 
 ### 🧑‍💻 About me
 
-I build web apps **end-to-end** — from the database schema to the last pixel of the UI.
+I'm an **Information Systems Engineer** and Full Stack developer. I build web apps **end-to-end** — from the database schema to the last pixel of the UI.
 Since **2024**, working at a company and as a freelancer, I've shipped production e-commerce with real payments, secured APIs, and integrated **AI (LLMs) into live products**.
 
-- 💼 **Full Stack Engineer @ Touken** (Chile, remote · 2025) — built features for an AI platform that analyzes audio, video and text responses with OpenAI
+- 💼 **Full Stack Engineer @ Touken** (Chile, remote · 2025) — built features for an AI platform used by 10 companies that analyzes audio, video and text responses with OpenAI
 - 🛒 **Freelance developer** (2024 – present) — designing, building and deploying web apps for clients, from requirements to post-launch support
-- 🎓 **Systems Engineering @ UTN FRSR** — 41 of 42 subjects passed, GPA 8.06 · graduating Feb 2027
+- 🎓 **Information Systems Engineer** — UTN FRSR 
 - 📍 San Rafael, Mendoza, Argentina
+
+---
+
+### ⚙️ How I work
+
+- 🔐 **Security by default** — JWT with refresh-token rotation, RBAC, Helmet, rate limiting, HMAC-verified webhooks and Zod validation
+- 🧪 **Tested and measured** — unit, e2e and component tests (Jest, Vitest, Testing Library), CI with GitHub Actions, and LLM evals with labeled cases
+- 🧱 **Maintainable architecture** — hexagonal architecture, transactional consistency and documented APIs (Swagger)
+- 🤖 **AI in real products** — LLMs (OpenAI, Gemini) with structured output, model fallbacks and human handoff for sensitive cases
 
 ---
 
@@ -35,7 +44,7 @@ Since **2024**, working at a company and as a freelancer, I've shipped productio
       <a href="https://alqubo.com"><img src="https://img.shields.io/badge/Live_demo-2EA043?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
       <a href="https://github.com/agustinalanis/alqubo-case-study"><img src="https://img.shields.io/badge/Case_study-30363D?style=flat-square&logo=github&logoColor=white" alt="Case study"/></a>
       <a href="https://agusdev-portfolio.vercel.app/proyectos/al-qubo-concept-store"><img src="https://img.shields.io/badge/Portfolio-8957E5?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-      <p>Production e-commerce for a concept store. Mercado Pago payments with HMAC-verified webhooks, JWT auth and an admin panel with bulk import.</p>
+      <p>Production e-commerce for a concept store. Mercado Pago payments with HMAC-verified webhooks, JWT auth and an admin panel with bulk import (200+ products). Lighthouse: 100 SEO, 100 Best Practices.</p>
       <code>Next.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
@@ -56,10 +65,12 @@ Since **2024**, working at a company and as a freelancer, I've shipped productio
       <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Prisma</code> <code>OpenAI API</code> <code>Swagger</code>
     </td>
     <td width="50%" valign="top">
-      <h3>💾 Digital Products Store</h3>
-      <a href="https://king-cuentas.vercel.app"><img src="https://img.shields.io/badge/Live_demo-2EA043?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
-      <p>Online store for digital products. Cart and client-side inventory state with Redux Toolkit, Helmet.js hardening, Cloudinary media and a CI/CD pipeline.</p>
-      <code>React</code> <code>Redux Toolkit</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code>
+      <h3>📨 AI Inbox Triage</h3>
+      <a href="https://ai-inbox-triage.pages.dev"><img src="https://img.shields.io/badge/Live_demo-2EA043?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Live demo"/></a>
+      <a href="https://github.com/agustinalanis/ai-inbox-triage"><img src="https://img.shields.io/badge/Repository-30363D?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
+      <a href="https://agusdev-portfolio.vercel.app/proyectos/ai-inbox-triage"><img src="https://img.shields.io/badge/Portfolio-8957E5?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+      <p>LLM-powered inbox triage for small businesses. Classifies and prioritizes messages with Gemini, escalates sensitive cases to a person and is measured with evals (45 labeled cases). The free-tier API can take about a minute to wake up on the first visit.</p>
+      <code>NestJS</code> <code>React</code> <code>Gemini</code> <code>Vercel AI SDK</code> <code>Prisma</code> <code>PostgreSQL</code>
     </td>
   </tr>
 </table>
@@ -82,6 +93,7 @@ Since **2024**, working at a company and as a freelancer, I've shipped productio
   <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query"/>
   <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand"/>
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" alt="OpenAI API"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
   <img src="https://img.shields.io/badge/JWT_%2F_RBAC-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT / RBAC"/>
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger"/>
@@ -91,4 +103,4 @@ Since **2024**, working at a company and as a freelancer, I've shipped productio
 
 ---
 
-<p align="center"><b>🔎 Open to Full Stack / Frontend roles (remote)</b> — <a href="mailto:agusalanis.dev@gmail.com">agusalanis.dev@gmail.com</a></p>
+<p align="center"><b>🔎 Open to Full Stack roles(remote)</b> — <a href="mailto:agusalanis.dev@gmail.com">agusalanis.dev@gmail.com</a></p>
